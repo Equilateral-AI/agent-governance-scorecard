@@ -24,7 +24,7 @@ Cross-references to external implementations, specifications, or standards are w
 
 - Proposals are discussed in their issue threads during the comment window.
 - At window close, the maintainers review all proposals and publish a disposition for each: accepted, accepted with modification, deferred, or declined -- with reasoning.
-- Accepted proposals are incorporated into the v1.1 draft, which is published for a final review period before adoption.
+- Accepted proposals are incorporated into the next draft, which is published for a final review period before adoption. For the window that closed on 2026-11-30, that draft is [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md), with dispositions in [DISPOSITIONS.md](DISPOSITIONS.md).
 
 ## Out of Scope
 
