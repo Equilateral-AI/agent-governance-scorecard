@@ -4,9 +4,9 @@
 
 The Agent Governance Scorecard is maintained under a publish-for-comment model: **proposed changes are published for comment before adoption.**
 
-This repository is the venue for that process. The v1.1 proposal window is now open.
+This repository is the venue for that process. The v1.1 proposal window closed on 2026-11-30. Review the [v2.0 draft](SCORECARD-v2.0-draft.md) and post feedback on [issue #3](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3) or the related proposal. Cite the EQ identifier, proposed wording and evidence. The final review closing date remains open.
 
-## How to Propose a Change
+## Original proposal instructions (closed window)
 
 1. **Open an issue** using the [v1.1 Proposal](../../issues/new?template=v11-proposal.yml) template.
 2. **Identify the dimension and criterion** your proposal affects.
@@ -24,7 +24,7 @@ Cross-references to external implementations, specifications, or standards are w
 
 - Proposals are discussed in their issue threads during the comment window.
 - At window close, the maintainers review all proposals and publish a disposition for each: accepted, accepted with modification, deferred, or declined -- with reasoning.
-- Accepted proposals are incorporated into the v1.1 draft, which is published for a final review period before adoption.
+- Accepted proposals are incorporated into the next draft, which is published for a final review period before adoption. For the window that closed on 2026-11-30, that draft is [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md), with dispositions in [DISPOSITIONS.md](DISPOSITIONS.md).
 
 ## Out of Scope
 
