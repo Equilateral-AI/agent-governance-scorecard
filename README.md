@@ -1,50 +1,36 @@
 # Agent Governance Scorecard
 
-Canonical mirror of the **Agent Governance Scorecard v1.0**, published January 2026.
+The scorecard evaluates whether a platform architecturally supports governance. Assessors examine what the platform enforces, what evidence it preserves and what a reviewer can verify.
 
-**Canonical URL**: [equilateral.ai/scorecard.html](https://equilateral.ai/scorecard.html)
+**[Read the published v2.0 scorecard](SCORECARD.md)** · 33 criteria across six dimensions · 23 December 2026
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+## Conduct an assessment
 
----
+1. Define the system, observation period, critical controls and prohibited effects before testing.
+2. Rate each criterion Yes, Partial or No and cite the evidence. Identify gaps and the weakest dimension.
+3. Apply the [scoring rules](SCORECARD.md#scoring). Only Yes counts toward coverage. A missing rating withholds the band. A high total cannot override a blocking finding.
 
-## v2.0 draft: final review
+| Dimension | Criteria | Count |
+|---|---|---:|
+| Control Towers | EQ-1.1 through EQ-1.5 | 5 |
+| Decision Integrity | EQ-2.1 through EQ-2.4 | 4 |
+| Observability | EQ-3.1 through EQ-3.6 | 6 |
+| Governance Enforcement | EQ-4.1 through EQ-4.8 | 8 |
+| Human-in-the-Loop (Calibrated Trust) | EQ-5.1 through EQ-5.5 | 5 |
+| System Evolution & Drift | EQ-6.1 through EQ-6.5 | 5 |
 
-The proposal window that opened on **2026-09-29** closed on **2026-11-30**. It was announced as a v1.1 window; the draft is labelled **v2.0** because of the size of the change.
+[Evidence standard](SCORECARD.md#evidence-standard) · [16 assessment cases](REVIEW-CASES.md) · [External crosswalks](CROSSWALKS.md)
 
-- **Draft:** [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md) (33 criteria, proposed `EQ-` identifiers, evidence standard)
-- **Dispositions:** [DISPOSITIONS.md](DISPOSITIONS.md), one entry per proposal, with reasoning
-- **Review aids:** [Crosswalks](CROSSWALKS.md) and [proposed assessment cases](REVIEW-CASES.md)
-- **Changes:** [CHANGELOG.md](CHANGELOG.md)
+## Which version should I cite?
 
-The draft is not adopted. [SCORECARD.md](SCORECARD.md) (v1.0) remains the normative text. To object to a disposition or comment on the draft, reply on the proposal's issue or on the [comment-period announcement](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3). See [CONTRIBUTING.md](CONTRIBUTING.md) for the process.
+Cite the criterion and edition, for example **EQ-4.8 (v2.0)**. Use the **v2.0.1** repository revision for the corrected publication. The original [v2.0 tag](https://github.com/Equilateral-AI/agent-governance-scorecard/tree/v2.0) placed the reviewed text in a draft file while the default document still contained v1.0. The correction preserves all 33 criterion rows and the scoring thresholds.
 
-## Contribution progress
+The [January 2026 edition](SCORECARD-v1.0.md) preserves the original 21 criteria for historical assessments. See the [changelog](CHANGELOG.md) for version details and file digests.
 
-See [PROGRESS.md](PROGRESS.md) for our AgentBaseline filings, proposals in this repository, external responses, and outstanding follow-up work.
+## Participate
 
-## About
+The [proposal window](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3) closed on 30 November 2026. Read the [dispositions](DISPOSITIONS.md) and [historical contribution register](PROGRESS.md). For corrections and new proposals, see [contributing](CONTRIBUTING.md).
 
-Six dimensions, 21 criteria (v1.0) for evaluating agent governance. The scorecard provides objective criteria for evaluating any AI agent platform's governance readiness.
+The [Raknor Agent Governance Standard](https://github.com/raknor-ai/agent-governance-standard) has its own scope, identifiers and release process.
 
-The document in this repository (`SCORECARD.md`) is the v1.0 text as served on 2026-08-19.
-
-**SHA-256**: `9ca14f3ab21a5f42f32451c7f7990c2a3b03ffe5429f9adfbc3d1512556811e5`
-
-## Status
-
-v1.0 is the **stable normative basis**. The [Raknor Agent Governance Standard](https://raknor.ai/standard.html) has a separate scope and revision process. This draft changes no Raknor control.
-
-## Issues
-
-Errata, clarifications, questions and draft review comments are welcome here. This repository is the venue for changes to the Agent Governance Scorecard. Changes to the Raknor operationalized standard have a [separate proposal process](https://github.com/raknor-ai/agent-governance-standard/issues/1).
-
-Errata may produce v1.0.x patch releases — normative content is frozen, typos are fixable.
-
-## License
-
-This work is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
----
-
-Mirror created 2026-08-19.
+[Equilateral AI](https://equilateral.ai/) · [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)

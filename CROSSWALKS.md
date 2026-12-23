@@ -1,6 +1,6 @@
-# External crosswalks for the v2.0 draft
+# External crosswalks for v2.0
 
-These are informative links for reviewers. Each row identifies a related question, the [scorecard criteria](SCORECARD-v2.0-draft.md) to inspect and a check or limitation. None establishes equivalence, adoption, compliance or endorsement.
+These are informative links for reviewers. Each row identifies a related question, the [scorecard criteria](SCORECARD.md) to inspect and a check or limitation. None establishes equivalence, adoption, compliance or endorsement.
 
 ## Agent Baseline
 

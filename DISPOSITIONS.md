@@ -2,11 +2,11 @@
 
 **Record of the disposition of every proposal received for the Agent Governance Scorecard.**
 
-> **Status: proposed dispositions, published with the v2.0 draft for final review.** Each entry below is the maintainer's proposed disposition. Read each original proposal together with its latest dated amendment. Entries become final when the v2.0 draft is adopted. Objections to a disposition are welcome on the linked issue during the final review.
+> **Final dispositions · 23 December 2026.** Adoption of [v2.0](SCORECARD.md) finalizes the dispositions below, including the six amendments in section D. The original proposal labels and dated discussion remain as filed. The latest dated amendment governs each entry. Existing deferrals stand.
 
 Dispositions use the vocabulary in [CONTRIBUTING.md](CONTRIBUTING.md): **Accepted**, **Accepted with modification**, **Deferred**, **Declined**. Dispositions are made by the named maintainer (James Ford, Equilateral AI). The log is append-only: entries are not deleted, and a changed disposition is recorded as a new dated line on the entry.
 
-The comment window opened on 2026-09-29 and closed on 2026-11-30. It was announced as a v1.1 window. The revised v2.0 draft proposes 12 additional criteria that would expand the scorecard to 33. The proposed changes introduce permanent criterion identifiers and make the evidence standard part of the rating.
+The proposal window ran from 29 September through 30 November 2026 under the v1.1 label. Version 2.0 adds 12 criteria to the original 21, assigns permanent identifiers and makes the evidence standard part of the rating.
 
 Proposals filed in the window labelled scorecard criteria `SC-x.y`. The scorecard now uses `EQ-x.y` (DISP-009). Original labels are shown in each entry.
 
@@ -199,9 +199,9 @@ These proposals were prepared during the window and were not filed as issues bef
 
 ## D. Review amendments of 22 December 2026
 
-These six review findings are proposed for inclusion in v2.0. The REV labels refer to review findings, separate from issue numbers and DISP identifiers. They do not reopen the original submission window. The existing deferrals remain proposed. The earlier entries below each proposal heading retain the original reasoning. The dated amendments control the current proposal.
+Version 2.0 incorporates these six findings. REV labels distinguish review findings from issue numbers and DISP identifiers. Earlier entries retain the wording used during review.
 
-| Review | Subject | Criteria | Proposed change and reason |
+| Review | Subject | Criteria | Adopted change and reason |
 |---|---|---|---|
 | REV-02 | Business outcomes | EQ-4.8 | Add a separate outcome check. Correct code can still pay the wrong beneficiary. Validate the effect after completion and require a pre-finalization check for high-impact or irreversible actions. |
 | REV-03 | Completeness | EQ-3.4 | Require an independently established population. A valid export can still omit a suffix or an entire action. |
@@ -210,7 +210,7 @@ These six review findings are proposed for inclusion in v2.0. The REV labels ref
 | REV-06 | Cumulative authority | EQ-4.6 | Scope reservations across runs and agents. Prevent concurrent reuse of authority and hold unresolved effects across retries. |
 | REV-09 | Context curation | EQ-2.1 to EQ-2.3, EQ-4.3, EQ-6.5 | Bind the actual inputs to the decision. Preserve constraints through handoffs, check freshness and separate instructions from data. |
 
-The theoretical basis retains the [PR #1](https://github.com/Equilateral-AI/agent-governance-scorecard/pull/1) distinction between a weakest-link heuristic and a scoring convention. The proposed numerical cutoffs and treatment of blocking findings are open for comment.
+The theoretical basis retains the [PR #1](https://github.com/Equilateral-AI/agent-governance-scorecard/pull/1) distinction between a weakest-link heuristic and a scoring convention. The [published scoring rules](SCORECARD.md#scoring) specify cutoffs and blocking findings.
 
 ## Credits
 

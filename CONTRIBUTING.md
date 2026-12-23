@@ -1,14 +1,14 @@
 # Contributing to the Agent Governance Scorecard
 
-## v1.1 Proposal Window
+## Proposing a change
 
 The Agent Governance Scorecard is maintained under a publish-for-comment model: **proposed changes are published for comment before adoption.**
 
-This repository is the venue for that process. The v1.1 proposal window closed on 2026-11-30. Review the [v2.0 draft](SCORECARD-v2.0-draft.md) and post feedback on [issue #3](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3) or the related proposal. Cite the EQ identifier, proposed wording and evidence. The final review closing date remains open.
+The [v1.1 proposal window](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3) closed on 30 November 2026. The resulting edition is [v2.0](SCORECARD.md). You can submit errata and proposals for future revisions through [GitHub Issues](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/new/choose).
 
-## Original proposal instructions (closed window)
+## Submission instructions
 
-1. **Open an issue** using the [v1.1 Proposal](../../issues/new?template=v11-proposal.yml) template.
+1. **Open an issue** using the [proposal form](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/new?template=proposal.yml).
 2. **Identify the dimension and criterion** your proposal affects.
 3. **Quote the current text** so reviewers can see what you are proposing to change.
 4. **State your proposed change** clearly -- what should the text say instead, or what should be added.
@@ -16,7 +16,7 @@ This repository is the venue for that process. The v1.1 proposal window closed o
 
 ## Scope
 
-Proposals may target any part of the v1.0 scorecard: dimensions, criteria, thresholds, methodology, definitions, scope, or structure. Proposals that add new criteria, modify existing requirements, or restructure dimensions are all in scope.
+Proposals may target any part of the v2.0 scorecard, including dimensions, criteria, thresholds, methodology, definitions, scope, or structure. Proposals that add new criteria, modify existing requirements, or restructure dimensions are all in scope.
 
 Cross-references to external implementations, specifications, or standards are welcome as supporting evidence. Proposals grounded in operational experience or disclosed implementation gaps carry more weight than abstract arguments.
 
@@ -24,7 +24,7 @@ Cross-references to external implementations, specifications, or standards are w
 
 - Proposals are discussed in their issue threads during the comment window.
 - At window close, the maintainers review all proposals and publish a disposition for each: accepted, accepted with modification, deferred, or declined -- with reasoning.
-- Accepted proposals are incorporated into the next draft, which is published for a final review period before adoption. For the window that closed on 2026-11-30, that draft is [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md), with dispositions in [DISPOSITIONS.md](DISPOSITIONS.md).
+- Accepted proposals are incorporated into the next draft, which is published for a final review period before adoption. See the [v2.0 disposition log](DISPOSITIONS.md) for the previous cycle.
 
 ## Out of Scope
 
