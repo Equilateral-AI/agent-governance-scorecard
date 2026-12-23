@@ -2,11 +2,20 @@
 
 All notable changes to the Agent Governance Scorecard.
 
+## [v2.0-draft] 2026-12-22
+
+- Retain all 32 earlier criteria. Add EQ-4.8 for business outcome validation, bringing the total to 33 across six dimensions.
+- Incorporate the six [review amendments](DISPOSITIONS.md) on outcomes, completeness, timing, containment, cumulative authority and context.
+- Distinguish testing an agent, testing each first-party component release, evaluating generated artifacts and checking actual business effects.
+- Propose whole-count scoring cutoffs for 33 criteria. Show blocking findings beside the coverage total.
+- Add [crosswalks](CROSSWALKS.md) and [review cases](REVIEW-CASES.md). Remove a reference to an authority control absent from the cited Agent Baseline revision.
+- Leave v1.0 unchanged pending review and adoption.
+
 ## [v2.0-draft] 2026-12-10
 
 Draft for final review: [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md). Not adopted. v1.0 remains normative. Dispositions for every proposal are in [DISPOSITIONS.md](DISPOSITIONS.md).
 
-Published as v2.0, not v1.1: the comment window was announced as v1.1, and the accepted changes add 11 criteria, introduce permanent identifiers and make the evidence standard part of the rating.
+Draft labelled v2.0. The comment window was announced as v1.1, and the accepted changes add 11 criteria, introduce permanent identifiers and make the evidence standard part of the rating.
 
 ### Added
 - **EQ-1.5** External backpressure response

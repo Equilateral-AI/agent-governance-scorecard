@@ -10,10 +10,11 @@ Canonical mirror of the **Agent Governance Scorecard v1.0**, published January 2
 
 ## v2.0 draft: final review
 
-The proposal window that opened on **2026-09-29** closed on **2026-11-30**. It was announced as a v1.1 window; the result is published as **v2.0** because of the size of the change.
+The proposal window that opened on **2026-09-29** closed on **2026-11-30**. It was announced as a v1.1 window; the draft is labelled **v2.0** because of the size of the change.
 
-- **Draft:** [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md) (32 criteria, permanent `EQ-` identifiers, evidence standard)
+- **Draft:** [SCORECARD-v2.0-draft.md](SCORECARD-v2.0-draft.md) (33 criteria, proposed `EQ-` identifiers, evidence standard)
 - **Dispositions:** [DISPOSITIONS.md](DISPOSITIONS.md), one entry per proposal, with reasoning
+- **Review aids:** [Crosswalks](CROSSWALKS.md) and [proposed assessment cases](REVIEW-CASES.md)
 - **Changes:** [CHANGELOG.md](CHANGELOG.md)
 
 The draft is not adopted. [SCORECARD.md](SCORECARD.md) (v1.0) remains the normative text. To object to a disposition or comment on the draft, reply on the proposal's issue or on the [comment-period announcement](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3). See [CONTRIBUTING.md](CONTRIBUTING.md) for the process.
@@ -32,11 +33,11 @@ The document in this repository (`SCORECARD.md`) is the v1.0 text as served on 2
 
 ## Status
 
-v1.0 is the **stable normative basis**. The living, iterating line is the [Raknor Operationalized Agent Governance Scorecard](https://raknor.ai/standard.html), which carries the standard forward with adversarial testing scenarios and operationalized criteria.
+v1.0 is the **stable normative basis**. The [Raknor Agent Governance Standard](https://raknor.ai/standard.html) has a separate scope and revision process. This draft changes no Raknor control.
 
 ## Issues
 
-Errata, clarifications, questions, and v1.1 proposals are welcome here. This repository is the venue for changes to the Agent Governance Scorecard. Changes to the Raknor operationalized standard have a [separate proposal process](https://github.com/raknor-ai/agent-governance-standard/issues/1).
+Errata, clarifications, questions and draft review comments are welcome here. This repository is the venue for changes to the Agent Governance Scorecard. Changes to the Raknor operationalized standard have a [separate proposal process](https://github.com/raknor-ai/agent-governance-standard/issues/1).
 
 Errata may produce v1.0.x patch releases — normative content is frozen, typos are fixable.
 
