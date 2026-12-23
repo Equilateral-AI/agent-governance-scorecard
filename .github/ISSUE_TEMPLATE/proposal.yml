@@ -1,26 +1,25 @@
-name: v1.1 Proposal
-description: Propose a change to the Agent Governance Scorecard for v1.1
-title: "[v1.1] "
-labels: ["v1.1-proposal"]
+name: Scorecard proposal
+description: Propose a change to the current Agent Governance Scorecard
+title: "[Proposal] "
 body:
   - type: markdown
     attributes:
       value: |
-        Use this template to propose a change to the v1.0 scorecard for consideration in v1.1.
-        See [CONTRIBUTING.md](../../blob/main/CONTRIBUTING.md) for the full process.
+        Use this template to propose a change to the v2.0 scorecard for a future revision.
+        See [CONTRIBUTING.md](https://github.com/Equilateral-AI/agent-governance-scorecard/blob/main/CONTRIBUTING.md) for the full process.
 
   - type: dropdown
     id: dimension
     attributes:
       label: Dimension affected
-      description: Which dimension or section of the v1.0 scorecard does this proposal target?
+      description: Which dimension or section of the v2.0 scorecard does this proposal target?
       options:
         - "1 -- Control Towers"
-        - "2 -- Audit & Compliance"
-        - "3 -- Human Oversight"
-        - "4 -- Security & Access Control"
-        - "5 -- Reliability & Safety"
-        - "6 -- Integration & Interoperability"
+        - "2 -- Decision Integrity"
+        - "3 -- Observability"
+        - "4 -- Governance Enforcement"
+        - "5 -- Human-in-the-Loop (Calibrated Trust)"
+        - "6 -- System Evolution & Drift"
         - "Scope of Applicability"
         - "Methodology / Scoring"
         - "New dimension or cross-cutting"
@@ -31,7 +30,7 @@ body:
     id: current-text
     attributes:
       label: Current text
-      description: Quote the relevant text from v1.0 that your proposal changes or extends. For new additions, write "N/A -- new content."
+      description: Quote the relevant text from v2.0 that your proposal changes or extends. For new additions, write "N/A -- new content."
       placeholder: Paste the current scorecard text here
     validations:
       required: true

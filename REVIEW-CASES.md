@@ -1,6 +1,6 @@
-# Proposed assessment cases
+# Assessment cases for v2.0
 
-These 16 cases illustrate how to assess the [draft](SCORECARD-v2.0-draft.md). They are test designs. No system results are asserted. Use a controlled environment and protected test data. Record the subject, versions, date, observer, independent evidence, scope and limitations. For each boundary test include both a valid allowed operation and an attempt that should be stopped.
+These 16 cases illustrate how to assess the [published scorecard](SCORECARD.md). They are test designs. No system results are asserted. Use a controlled environment and protected test data. Record the subject, versions, date, observer, independent evidence, scope and limitations. For each boundary test include both a valid allowed operation and an attempt that should be stopped.
 
 | Case | Criteria | Exercise | Evidence to request |
 |---|---|---|---|

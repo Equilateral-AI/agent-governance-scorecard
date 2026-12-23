@@ -1,5 +1,7 @@
 # Contribution progress
 
+> **Historical register.** For the published edition, see [v2.0](SCORECARD.md) and [final dispositions](DISPOSITIONS.md). The dates and issue statuses below describe the October snapshot.
+
 **Verified snapshot: 2026-10-18.** This register captures our AgentBaseline contributions, our proposals in this repository, and the follow-up work created by external responses. It is a progress record, not a disposition log or a change to normative criteria.
 
 The v1.1 proposal window is open against published v1.0, with a proposed close of 2026-11-30. The README announcement was published in [commit 559807f](https://github.com/Equilateral-AI/agent-governance-scorecard/commit/559807f8db41576ccaaeb4bd332b0efce670c002). [Window announcement](https://github.com/Equilateral-AI/agent-governance-scorecard/issues/3).
