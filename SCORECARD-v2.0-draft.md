@@ -68,7 +68,7 @@ A reviewer should be able to identify the evidence, rules and approvals availabl
 
 *"Traceability over blind trust."*
 
-Every agent action must be visible, recorded and auditable. Human and AI actions flow through the same audit infrastructure. A record that only the operator can interpret or check is a claim, not evidence.
+Every agent action must be visible, recorded and auditable. Human and AI actions flow through the same audit infrastructure. A record that only the operator can interpret or check may support a limited finding. Disclose that dependency. Independent verification requires evidence a reviewer can check without relying on the operator’s services.
 
 | # | Criterion | Y/P/N | Evidence |
 |---|-----------|-------|----------|
